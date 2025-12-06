@@ -1,0 +1,8 @@
+{
+  "name": "UPLIFT - Governance AI",
+  "description": "AI-powered multimodal citizen grievance redressal and governance dashboard using Gemini 3 Pro.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
